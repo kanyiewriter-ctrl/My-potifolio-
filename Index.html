@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f4f4f4;
+      transition: background 0.4s ease, color 0.4s ease;
+    }
+
+    .container {
+      margin-top: 50px;
+      padding: 20px;
+      background: white;
+      width: 320px;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 10px;
+      transition: background 0.4s ease, color 0.4s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    img#profilePhoto {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 20px auto;
+      transition: transform 0.3s ease;
+    }
+
+    img#profilePhoto:hover {
+      transform: scale(1.05);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    .project {
+      background: #f9f9f9;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+      background: #eaeaea;
+    }
+
+    .social-links {
+      margin: 15px 0;
+    }
+
+    .social-links a {
+      display: inline-block;
+      margin: 5px;
+      padding: 8px 12px;
+      background: #007acc;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .social-links a:hover {
+      background: #005f99;
+      transform: scale(1.05);
+    }
+
+    .social-links i {
+      margin-right: 8px;
+      font-size: 18px;
+    }
+
+    button {
+      padding: 10px 15px;
+      margin: 10px;
+      border: none;
+      background: #007acc;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #005f99;
+    }
+
+    /* Dark Mode */
+    .dark-mode {
+      background-color: #1e1e1e;
+      color: white;
+    }
+
+    .dark-mode .container {
+      background: #2c2c2c;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .dark-mode .project {
+      background: #3a3a3a;
+    }
+
+    .dark-mode .project:hover {
+      background: #4a4a4a;
+    }
+
+    .dark-mode .social-links a {
+      background: #1a73e8;
+    }
+
+    .dark-mode .social-links a:hover {
+      background: #135abe;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <img id="profilePhoto" src="https://via.placeholder.com/150.png?text=My+Photo" alt="Profile Photo">
+
+    <h1>My Portfolio</h1>
+    <p>Hello! I'm learning how to build websites.</p>
+
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>A simple website built using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="project">
+      <h3>Python Quiz Program</h3>
+      <p>A basic quiz app created while learning Python.</p>
+    </div>
+
+    <div class="project">
+      <h3>Simple Calculator App</h3>
+      <p>A calculator that performs basic math operations.</p>
+    </div>
+
+    <h2>Connect With Me</h2>
+
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i> GitHub</a>
+      <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+    </div>
+
+    <button id="helloBtn">Say Hello</button>
+    <button id="darkModeBtn">Toggle Dark Mode 🌙</button>
+
+  </div>
+
+  <script>
+    document.getElementById("helloBtn").addEventListener("click", function() {
+      alert("Thanks for visiting my portfolio!");
+    });
+
+    document.getElementById("darkModeBtn").addEventListener("click", function() {
+      document.body.classList.toggle("dark-mode");
+    });
+  </script>
+
+</body>
+</html>
